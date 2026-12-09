@@ -4,7 +4,6 @@ This repository contains basic Python examples and exercises for beginners. It c
 
 ## 📁 Project Structure
 
-
 ## 📌 Topics Covered
 
 - ✅ Hello World
@@ -18,5 +17,6 @@ This repository contains basic Python examples and exercises for beginners. It c
 ### 1. Clone the Repository
 
 ```bash
+
 git remote add origin https://github.com/ZohaibKhanDev/Python_Basic.git
 cd Python_Basic
